@@ -1,0 +1,57 @@
+{
+  "manifest_version": 2,
+  "name": "Basileous Dark",
+  "version": "1.1",
+  "description": "Basileous Dark (Hemus) \u2014 stained near-black with oxblood selection and a blood-red accent. Sharp, angular, no nonsense.",
+  "author": "Basileous",
+  "homepage_url": "https://basileous.com",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "basileous-dark@basileous.com"
+    }
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/header.png"
+    },
+    "colors": {
+      "frame": "#0b0708",
+      "frame_inactive": "#100a0b",
+      "tab_background_text": "#958a8c",
+      "tab_text": "#eee6e8",
+      "tab_selected": "#150c0d",
+      "tab_line": "#ff4d6d",
+      "tab_loading": "#ff4d6d",
+      "toolbar": "#150c0d",
+      "toolbar_text": "#eee6e8",
+      "toolbar_top_separator": "#3f1820",
+      "toolbar_bottom_separator": "#3f1820",
+      "toolbar_vertical_separator": "#3f1820",
+      "toolbar_field": "#100a0b",
+      "toolbar_field_text": "#eee6e8",
+      "toolbar_field_border": "#3f1820",
+      "toolbar_field_focus": "#100a0b",
+      "toolbar_field_text_focus": "#eee6e8",
+      "toolbar_field_border_focus": "#ff4d6d",
+      "toolbar_field_highlight": "#3f1820",
+      "toolbar_field_highlight_text": "#ffffff",
+      "icons": "#eee6e8",
+      "icons_attention": "#ff4d6d",
+      "button_background_hover": "#1e1214",
+      "button_background_active": "#3f1820",
+      "popup": "#150c0d",
+      "popup_text": "#eee6e8",
+      "popup_border": "#3f1820",
+      "popup_highlight": "#3f1820",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#100a0b",
+      "sidebar_text": "#eee6e8",
+      "sidebar_border": "#3f1820",
+      "sidebar_highlight": "#3f1820",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#150c0d",
+      "ntp_text": "#eee6e8",
+      "focus_outline": "#ff4d6d"
+    }
+  }
+}

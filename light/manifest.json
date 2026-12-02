@@ -1,0 +1,57 @@
+{
+  "manifest_version": 2,
+  "name": "Basileous Light",
+  "version": "1.1",
+  "description": "Basileous Light (Hemus) \u2014 stained cream with oxblood selection and a blood-red accent. Sharp, angular, no nonsense.",
+  "author": "Basileous",
+  "homepage_url": "https://basileous.com",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "basileous-light@basileous.com"
+    }
+  },
+  "theme": {
+    "images": {
+      "theme_frame": "images/header.png"
+    },
+    "colors": {
+      "frame": "#e5dbdc",
+      "frame_inactive": "#efe7e8",
+      "tab_background_text": "#6f6466",
+      "tab_text": "#1c1415",
+      "tab_selected": "#f8f3f3",
+      "tab_line": "#d6234a",
+      "tab_loading": "#d6234a",
+      "toolbar": "#f8f3f3",
+      "toolbar_text": "#1c1415",
+      "toolbar_top_separator": "#e5dbdc",
+      "toolbar_bottom_separator": "#e5dbdc",
+      "toolbar_vertical_separator": "#e5dbdc",
+      "toolbar_field": "#fffbfb",
+      "toolbar_field_text": "#1c1415",
+      "toolbar_field_border": "#e5dbdc",
+      "toolbar_field_focus": "#fffbfb",
+      "toolbar_field_text_focus": "#1c1415",
+      "toolbar_field_border_focus": "#d6234a",
+      "toolbar_field_highlight": "#f2d0d6",
+      "toolbar_field_highlight_text": "#1c1415",
+      "icons": "#3d3133",
+      "icons_attention": "#d6234a",
+      "button_background_hover": "#efe7e8",
+      "button_background_active": "#f2d0d6",
+      "popup": "#f8f3f3",
+      "popup_text": "#1c1415",
+      "popup_border": "#e5dbdc",
+      "popup_highlight": "#f2d0d6",
+      "popup_highlight_text": "#1c1415",
+      "sidebar": "#f8f3f3",
+      "sidebar_text": "#1c1415",
+      "sidebar_border": "#e5dbdc",
+      "sidebar_highlight": "#f2d0d6",
+      "sidebar_highlight_text": "#1c1415",
+      "ntp_background": "#f8f3f3",
+      "ntp_text": "#1c1415",
+      "focus_outline": "#d6234a"
+    }
+  }
+}
