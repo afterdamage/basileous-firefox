@@ -1,6 +1,6 @@
 # Basileous for Firefox
 
-> Dark and light themes for Firefox in the Basileous (Hemus) palette — sharp, angular, no nonsense.
+> Dark and light themes for Firefox in the Basileous palette — sharp, angular, no nonsense.
 
 | Dark | Light |
 |------|-------|
@@ -45,7 +45,7 @@ Issues and pull requests are welcome. Colour tweaks live in each theme's `manife
 
 ## Team
 
-- [Vasil Vasilev](https://github.com/afterdamage) — author and maintainer
+- [afterdamage](https://github.com/afterdamage) — author and maintainer
 
 ## License
 
