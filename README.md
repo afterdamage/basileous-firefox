@@ -1,34 +1,52 @@
 # Basileous for Firefox
 
-Firefox themes in the Basileous (Hemus) palette — sharp, angular, no nonsense.
+> Dark and light themes for Firefox in the Basileous (Hemus) palette — sharp, angular, no nonsense.
 
-| Theme | Folder | Add-on ID | Release |
-|-------|--------|-----------|---------|
-| Basileous Dark | `dark/` | `basileous-dark@basileous.com` | `releases/basileous-dark-1.1.xpi` |
-| Basileous Light | `light/` | `basileous-light@basileous.com` | `releases/basileous-light-1.1.xpi` |
+| Dark | Light |
+|------|-------|
+| ![Basileous Dark](docs/preview-dark.png) | ![Basileous Light](docs/preview-light.png) |
 
-Both are submitted to addons.mozilla.org (pending review at time of writing).
+_The images above are illustrations of the palette applied to the Firefox UI, not screenshots._
+
+## Install
+
+Both themes are submitted to the [Firefox Add-ons](https://addons.mozilla.org) store (review pending). Once approved they will be available here:
+
+- Basileous Dark — https://addons.mozilla.org/firefox/addon/basileous-dark/
+- Basileous Light — https://addons.mozilla.org/firefox/addon/basileous-light/
+
+Full instructions, including loading from source, are in [INSTALL.md](INSTALL.md) and at <https://basileous.com/firefox>.
 
 ## Palette
 
 | | Dark | Light |
 |---|---|---|
-| Accent | `#ff4d6d` | `#d6234a` |
+| Accent (blood) | `#ff4d6d` | `#d6234a` |
 | Selection (oxblood) | `#3f1820` | `#f2d0d6` |
-| Background | `#150c0d` | `#f8f3f3` |
+| Background (stain / stained cream) | `#150c0d` | `#f8f3f3` |
 | Foreground | `#eee6e8` | `#1c1415` |
+| Muted | `#958a8c` | `#6f6466` |
 
-## Try it locally
+The same palette powers the rest of the Basileous theme line — see [basileous.com](https://basileous.com).
 
-Open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on…** and pick a theme's `manifest.json`.
+## Repository layout
 
-## Build
-
-```sh
-cd dark && zip -r ../releases/basileous-dark-1.1.xpi . && cd ..
-cd light && zip -r ../releases/basileous-light-1.1.xpi . && cd ..
 ```
+Addon/dark/      Basileous Dark — manifest.json + header image
+Addon/light/     Basileous Light — manifest.json + header image
+releases/        Packaged .xpi builds
+docs/            Preview images and website copy
+INSTALL.md       Install and build instructions
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Colour tweaks live in each theme's `manifest.json` under `theme.colors`; please keep both variants in step and bump `version` when you change one.
+
+## Team
+
+- [Vasil Vasilev](https://github.com/afterdamage) — author and maintainer
 
 ## License
 
-Listed on AMO under CC BY-NC-ND 4.0 (Attribution-NonCommercial-NoDerivatives).
+[MIT](LICENSE)
